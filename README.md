@@ -43,7 +43,7 @@ Donor titles are never bundled or downloaded. Dump them with GodMode9 "Build CIA
 
 ## Credit
 
-- [YANBF](https://github.com/YANBForwarder/YANBF) (GPL-2.0): DS forwarder, modified to launch TWiLight Menu++
-- [TWiLight Menu++](https://github.com/DS-Homebrew/TWiLightMenu) (GPL-3.0): DS game launcher, modified forwarder receivers
+- [YANBF](https://github.com/YANBForwarder/YANBF) (GPL-2.0): DS forwarder, modified to launch TWiLight Menu++ ([modified source](https://github.com/fosterbarnes/YANBF/tree/ciaGoober))
+- [TWiLight Menu++](https://github.com/DS-Homebrew/TWiLightMenu) (GPL-3.0): DS game launcher, modified forwarder receivers ([modified source](https://github.com/fosterbarnes/TWiLightMenu/tree/ciaGoober))
 - [bannertool](https://github.com/Epicpkmn11/bannertool) (MIT) and [makerom](https://github.com/3DSGuy/Project_CTR) (MIT): banner and CIA building
 - [LaunchBox Games Database](https://gamesdb.launchbox-app.com/): game art

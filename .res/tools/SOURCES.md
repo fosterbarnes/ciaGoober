@@ -11,10 +11,11 @@ this folder to `tools\` beside `ciaGoober.exe`.
 | `build-cia.rsf` | `72E97E56D41C846BD8E1012AB9C8959A189329EF755798253CB6D47970CC21FB` | `nds\YANBF\generator\data` |
 
 `forwarder.elf` is identical in `YANBF\forwarder`, `YANBF\generator\data` and the
-`publish\yanbfWindowsThemed` package. Its source is YANBF
-(https://github.com/YANBForwarder/YANBF) at `bcd13c73469fab5777b60b94bd46ece5dba6ce7a` plus the
-local changes in `nds\YANBF\forwarder\source\main.c` (`aptSetChainloader` launch of TWiLight).
-Rebuild it with the MSYS2 command in the nds README, then update this table.
+`publish\yanbfWindowsThemed` package. Its source is the `ciaGoober` branch of the YANBF fork
+(https://github.com/fosterbarnes/YANBF/tree/ciaGoober), commit `1deca88`: upstream
+`bcd13c73469fab5777b60b94bd46ece5dba6ce7a` plus the `forwarder/source/main.c` changes
+(`aptSetChainloader` launch of TWiLight). Rebuild it with the MSYS2 command in the nds README,
+then update this table.
 
 ## Licenses
 
@@ -22,7 +23,4 @@ Rebuild it with the MSYS2 command in the nds README, then update this table.
 | --- | --- | --- |
 | `bannertool.exe` | MIT | https://github.com/Epicpkmn11/bannertool (v1.2.2 release) |
 | `makerom.exe` | MIT | https://github.com/3DSGuy/Project_CTR (`makerom/LICENSE`) |
-| `forwarder.elf`, `build-cia.rsf` | GPL-2.0 | https://github.com/YANBForwarder/YANBF |
-
-TODO: `forwarder.elf` is a modified GPL-2.0 build. Publish the `main.c` changes (patch or fork)
-before shipping a public release.
+| `forwarder.elf`, `build-cia.rsf` | GPL-2.0 | https://github.com/fosterbarnes/YANBF/tree/ciaGoober (modified; upstream https://github.com/YANBForwarder/YANBF) |
