@@ -5,9 +5,14 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <!-- Every project stamps its assembly with the repo version. -->
-    <VersionContents>$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)..\.version\version').Trim())</VersionContents>
+    <VersionContents>$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)..\VERSION').Trim())</VersionContents>
     <Version>$(VersionContents)</Version>
     <AssemblyVersion>$(VersionContents).0</AssemblyVersion>
     <FileVersion>$(VersionContents).0</FileVersion>
+  </PropertyGroup>
+  <!-- Debug details hold the path of your home folder, so releases go out without them. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <XamlDebuggingInformation>false</XamlDebuggingInformation>
   </PropertyGroup>
 </Project>

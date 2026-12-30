@@ -1,8 +1,0 @@
-{
-  "buildNotes": "buildNotes.md",
-  "subjectRules": "AGENTS.md \"buildNotes.txt (commit message)\"",
-  "tags": true,
-  "tests": true,
-  "release": true,
-  "appPaths": "^(src/ciaGoober/|src/ciaGooberCore/|src/Directory\\.Build\\.props$|\\.res/|\\.installer/|\\.version/)"
-}

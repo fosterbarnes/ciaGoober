@@ -5,7 +5,7 @@
     <UseWPF>true</UseWPF>
     <RootNamespace>CiaGoober</RootNamespace>
     <AssemblyName>ciaGoober</AssemblyName>
-    <ApplicationIcon>..\..\.res\icon\icon.ico</ApplicationIcon>
+    <ApplicationIcon>..\..\res\icon\icon.ico</ApplicationIcon>
     <Platforms>AnyCPU;x64</Platforms>
     <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
   </PropertyGroup>
@@ -17,11 +17,11 @@
     <ProjectReference Include="..\ciaGooberCore\ciaGooberCore.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <Resource Include="..\..\.res\icon\icon512.png" Link="Resources\icon512.png" />
-    <Content Include="..\..\.version\version" Link="Version" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
-    <Content Include="..\..\.res\tools\*" Exclude="..\..\.res\tools\*.md" Link="tools\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
-    <Content Include="..\..\.res\ogg\*" Exclude="..\..\.res\ogg\*.md" Link="ogg\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
-    <Content Include="..\..\.res\sd\*" Exclude="..\..\.res\sd\*.md" Link="sd\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
-    <Content Include="..\..\.res\launchbox\*.json" Link="launchbox\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <Resource Include="..\..\res\icon\icon512.png" Link="Resources\icon512.png" />
+    <Content Include="..\..\VERSION" Link="Version" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <Content Include="..\..\res\tools\*" Exclude="..\..\res\tools\*.md" Link="tools\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <Content Include="..\..\res\ogg\*" Exclude="..\..\res\ogg\*.md" Link="ogg\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <Content Include="..\..\res\sd\*" Exclude="..\..\res\sd\*.md" Link="sd\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <Content Include="..\..\res\launchbox\*.json" Link="launchbox\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
   </ItemGroup>
 </Project>

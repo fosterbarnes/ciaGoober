@@ -1,7 +1,7 @@
 namespace CiaGoober.Core;
 
 // One place for every folder the app reads or writes. App data is per user; bundled files sit
-// beside the executable (copied there from .res by the app project).
+// beside the executable (copied there from res by the app project).
 public static class AppPaths
 {
     public static string AppData { get; } = Path.Combine(

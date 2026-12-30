@@ -1,13 +1,18 @@
 bin/
 obj/
 publish/
-.installer/Output/
 .config/
-.version/versionBuild
 desktop.ini
 buildNotes.*
 *.user
 *.suo
 *.md
 !SOURCES.md
-.res/yapBot.json
+res/yapBot.json
+
+# The next commit message and release notes, an unfinished release and private build routing
+/commit.md
+/release.md
+/scripts/releaseState.json
+/scripts/releaseState.json.tmp
+/scripts/remoteHelper.ps1
