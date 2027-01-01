@@ -10,9 +10,6 @@ buildNotes.*
 !SOURCES.md
 res/yapBot.json
 
-# The next commit message and release notes, an unfinished release and private build routing
+# The next commit message and release notes
 /commit.md
 /release.md
-/scripts/releaseState.json
-/scripts/releaseState.json.tmp
-/scripts/remoteHelper.ps1
